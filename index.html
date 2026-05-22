@@ -91,16 +91,31 @@
     border-bottom-color: rgba(16,42,67,0.22);
     box-shadow: 0 14px 34px rgba(16,42,67,0.075);
   }
-  .nav-logo {
-    font-family: var(--font-display);
-    font-size: 1.22rem;
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: 0;
-    color: var(--navy);
+  .site-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 42px;
+    height: 52px;
+    overflow: hidden;
+    background: var(--navy);
+    border: 1px solid rgba(185,154,102,0.32);
+    border-radius: var(--radius-control);
     text-decoration: none;
+    box-shadow: 0 8px 20px rgba(16,42,67,0.08);
   }
-  .nav-logo span { color: var(--accent-soft); }
+  .site-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1075 / 1463;
+    object-fit: contain;
+    image-rendering: auto;
+  }
+  .nav-logo {
+    margin-right: 1.75rem;
+  }
   .nav-links { display: flex; gap: 2.15rem; list-style: none; align-items: center; }
   .nav-mobile-cta { display: none; }
   .nav-links a {
@@ -943,15 +958,17 @@
     gap: 2.5rem;
   }
   .footer-logo {
-    font-family: var(--font-display);
-    font-size: 1.22rem;
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: 0;
-    color: var(--white);
-    text-decoration: none;
+    justify-content: flex-start;
+    width: 39px;
+    height: 50px;
+    margin-bottom: 1.15rem;
+    box-shadow: none;
   }
-  .footer-logo span { color: var(--accent-soft); }
+  .footer-logo img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.96;
+  }
   .footer-tagline, .footer-copy, .footer-note { font-size: 0.98rem; color: rgba(255,255,255,0.76); line-height: 1.78; margin-top: 1rem; }
   .footer-heading {
     font-family: var(--font-sans);
@@ -992,7 +1009,9 @@
   .fade-up.visible { opacity: 1; transform: translateY(0); }
 
   @media (max-width: 900px) {
-    nav { min-height: 76px; padding: 1rem 1.5rem; }
+    nav { min-height: 70px; padding: 0.85rem 1.5rem; }
+    .site-logo { width: 34px; height: 42px; }
+    .footer-logo { width: 36px; height: 46px; }
     .menu-toggle { display: flex; }
     .nav-links {
       display: none;
@@ -1098,7 +1117,9 @@
 
 <!-- NAV -->
 <nav>
-  <a href="#home" class="nav-logo">Falcon<span>&</span>Co</a>
+  <a href="#home" class="site-logo nav-logo" aria-label="Falcon & Co home">
+    <img src="assets/images/falcon-logo.png" srcset="assets/images/falcon-logo-220.png 161w, assets/images/falcon-logo.png 1075w" sizes="(max-width: 900px) 34px, 42px" alt="Falcon & Co Logo" width="1075" height="1463" decoding="async" fetchpriority="high">
+  </a>
   <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
     <span class="menu-toggle-lines" aria-hidden="true"></span>
   </button>
@@ -1632,7 +1653,9 @@
 <!-- FOOTER -->
 <footer>
   <div>
-    <a href="#home" class="footer-logo">Falcon<span>&</span>Co</a>
+    <a href="#home" class="site-logo footer-logo" aria-label="Falcon & Co home">
+      <img src="assets/images/falcon-logo.png" srcset="assets/images/falcon-logo-220.png 161w, assets/images/falcon-logo.png 1075w" sizes="(max-width: 900px) 36px, 39px" alt="Falcon & Co Logo" width="1075" height="1463" loading="lazy" decoding="async">
+    </a>
     <p class="footer-tagline">Tax, accounting, bookkeeping, payroll, and business advisory support for clients across Pakistan.</p>
     <div class="footer-copy">© 2026 Falcon & Co. All rights reserved. Lahore, Pakistan.</div>
   </div>
