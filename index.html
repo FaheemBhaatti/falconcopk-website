@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional tax, accounting, bookkeeping, payroll, and business advisory services for individuals, freelancers, SMEs, and companies across Pakistan.">
+<meta property="og:title" content="Falcon & Co — Tax, Accounting & Business Advisory">
+<meta property="og:description" content="Professional tax, accounting, bookkeeping, payroll, and business advisory services for individuals, freelancers, SMEs, and companies across Pakistan.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f2a44'/%3E%3Ctext x='50%25' y='57%25' text-anchor='middle' font-size='34' font-family='Arial' font-weight='700' fill='%23d6b75a'%3EF%3C/text%3E%3C/svg%3E">
+<title>Falcon & Co — Tax, Accounting & Business Advisory</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #111827;
+    --white: #ffffff;
+    --cream: #f7f5f0;
+    --gold: #b89338;
+    --gold-light: #d6b75a;
+    --gold-dark: #8a6a22;
+    --gray: #5f6673;
+    --gray-light: #e3ded4;
+    --accent: #0f2a44;
+    --accent-light: #173b5c;
+    --surface: #ffffff;
+    --surface-soft: #f3efe7;
+    --border: #e3ded4;
+    --text-body: #374151;
+    --text-muted: #5f6673;
+    --border-gold: rgba(184,147,56,0.22);
+    --border-soft: rgba(17,24,39,0.1);
+    --shadow-soft: 0 18px 45px rgba(15,42,68,0.08);
+    --shadow-card: 0 10px 28px rgba(15,42,68,0.07);
+    --radius-card: 8px;
+    --radius-control: 6px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    background: var(--cream);
+    color: var(--black);
+    overflow-x: hidden;
+  }
+
+  a, button, input, select, textarea { font: inherit; }
+  a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--gold-light);
+    outline-offset: 3px;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.25rem 4rem;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 8px 28px rgba(15,42,68,0.06);
+  }
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .nav-logo span { color: var(--gold-dark); }
+  .nav-links { display: flex; gap: 2.25rem; list-style: none; }
+  .nav-mobile-cta { display: none; }
+  .nav-links a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.035em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-dark); }
+  .menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    align-items: center;
+    justify-content: center;
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    color: var(--accent);
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .menu-toggle:hover { background: #ebe5d9; border-color: rgba(15,42,68,0.2); }
+  .menu-toggle-lines,
+  .menu-toggle-lines::before,
+  .menu-toggle-lines::after {
+    display: block;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    position: relative;
+    transition: transform 0.2s, opacity 0.2s;
+  }
+  .menu-toggle-lines::before,
+  .menu-toggle-lines::after {
+    content: '';
+    position: absolute;
+    left: 0;
+  }
+  .menu-toggle-lines::before { top: -6px; }
+  .menu-toggle-lines::after { top: 6px; }
+  nav.menu-open .menu-toggle-lines { background: transparent; }
+  nav.menu-open .menu-toggle-lines::before { transform: translateY(6px) rotate(45deg); }
+  nav.menu-open .menu-toggle-lines::after { transform: translateY(-6px) rotate(-45deg); }
+  .nav-cta {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--accent);
+    border: none;
+    padding: 0.7rem 1.45rem;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .nav-cta:hover { background: var(--accent-light); transform: translateY(-1px); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 94vh;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 0 4rem 6rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(135deg, rgba(255,255,255,0.92), rgba(247,245,240,0.98)),
+      var(--cream);
+  }
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(15,42,68,0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(15,42,68,0.035) 1px, transparent 1px);
+    background-size: 120px 120px;
+    opacity: 0.12;
+    mask-image: linear-gradient(to bottom, transparent 0%, black 24%, black 72%, transparent 100%);
+  }
+  .hero-eyebrow {
+    font-size: 0.86rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 1.5rem;
+    position: relative;
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block; width: 40px; height: 1px;
+    background: var(--gold);
+  }
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.9rem, 5.8vw, 5.15rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0;
+    margin-bottom: 2rem;
+    position: relative;
+    color: var(--black);
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--gold-dark);
+  }
+  .hero-sub {
+    font-size: clamp(1.15rem, 1.3vw, 1.25rem);
+    font-weight: 400;
+    color: var(--text-body);
+    max-width: 590px;
+    line-height: 1.7;
+    margin-bottom: 3rem;
+    position: relative;
+  }
+  .hero-actions { display: flex; gap: 1rem; align-items: center; position: relative; }
+  .btn-primary {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--accent);
+    border: none;
+    padding: 1.05rem 2.45rem;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--accent-light); transform: translateY(-2px); }
+  .btn-secondary {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--surface);
+    border: 1px solid rgba(15,42,68,0.2);
+    padding: 1.05rem 2.45rem;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    display: inline-block;
+  }
+  .btn-secondary:hover { border-color: var(--accent); color: var(--white); background: var(--accent); }
+  .hero-stats {
+    position: absolute; right: 4rem; bottom: 6rem;
+    display: flex; flex-direction: column; gap: 1.6rem;
+  }
+  .trust-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+    max-width: 920px;
+    margin-top: 2.25rem;
+    position: relative;
+  }
+  .trust-badge {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-body);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    padding: 1rem 1.1rem;
+    font-size: 0.95rem;
+    line-height: 1.45;
+    letter-spacing: 0.01em;
+  }
+  .trust-badge strong {
+    display: block;
+    font-family: 'Syne', sans-serif;
+    color: var(--accent);
+    font-size: 0.78rem;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    margin-bottom: 0.2rem;
+  }
+  .hero-stat { text-align: right; }
+  .hero-stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2rem; font-weight: 800;
+    color: var(--accent); line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 0.82rem; font-weight: 500;
+    letter-spacing: 0.09em; text-transform: uppercase;
+    color: var(--gray); margin-top: 6px;
+  }
+
+  /* ── MARQUEE ── */
+  .marquee-strip {
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    padding: 1rem 0;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee-inner {
+    display: inline-flex; gap: 3rem;
+    animation: marquee 20s linear infinite;
+  }
+  .marquee-item {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    display: flex; align-items: center; gap: 1rem;
+  }
+  .marquee-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ── SECTIONS ── */
+  section { padding: 7rem 4rem; }
+  .section-label {
+    font-size: 0.86rem;
+    font-weight: 600;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 1.15rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .section-label::before {
+    content: '';
+    display: block; width: 28px; height: 1px;
+    background: var(--gold);
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.3rem, 4.5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: 0;
+    margin-bottom: 1.75rem;
+    color: var(--black);
+  }
+  .section-title em { font-style: normal; color: var(--gold-dark); }
+  .section-body {
+    font-size: 1.04rem;
+    font-weight: 400;
+    color: var(--text-body);
+    line-height: 1.75;
+    max-width: 600px;
+  }
+
+  /* ── ABOUT ── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6.5rem;
+    align-items: center;
+  }
+  .about-right { }
+  .about-quote {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.45;
+    color: var(--accent);
+    border-left: 3px solid var(--gold);
+    padding-left: 1.5rem;
+    margin: 2.5rem 0;
+  }
+  .about-values { display: flex; flex-direction: column; gap: 1.1rem; margin-top: 2rem; }
+  .about-value {
+    display: flex; align-items: flex-start; gap: 1.15rem;
+    padding: 1.45rem 1.6rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .value-icon {
+    width: 32px; height: 32px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(15,42,68,0.08);
+    color: var(--accent);
+    font-size: 0.95rem;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+  }
+  .value-text { flex: 1; }
+  .value-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--black);
+    margin-bottom: 3px;
+    letter-spacing: 0.04em;
+  }
+  .value-desc { font-size: 0.98rem; color: var(--text-muted); line-height: 1.7; }
+
+  /* ── CONSULTANT ── */
+  .consultant-section { padding-top: 0; }
+  .consultant-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.92fr);
+    gap: 4.5rem;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 6rem;
+  }
+  .consultant-card {
+    min-height: 420px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: stretch;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+  }
+  .consultant-card::before {
+    content: '';
+    position: absolute;
+    inset: 2rem;
+    border: 1px solid rgba(15,42,68,0.08);
+    pointer-events: none;
+  }
+  .consultant-card::after {
+    content: '';
+    position: absolute;
+    width: 190px;
+    height: 190px;
+    right: -64px;
+    bottom: -72px;
+    border: 1px solid rgba(15,42,68,0.08);
+    transform: rotate(12deg);
+    pointer-events: none;
+  }
+  .advisory-card-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+  }
+  .advisory-card-kicker {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 1.1rem;
+  }
+  .advisory-card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.65rem, 2.4vw, 2.2rem);
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.12;
+    letter-spacing: 0;
+    margin-bottom: 1.15rem;
+  }
+  .advisory-card-subtitle {
+    color: var(--text-body);
+    font-size: 1rem;
+    line-height: 1.75;
+    max-width: 520px;
+    margin-bottom: 2rem;
+  }
+  .advisory-credentials {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+  .advisory-credential {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    color: var(--text-body);
+    font-size: 0.98rem;
+    line-height: 1.45;
+    padding: 0.85rem 0.95rem;
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    border-radius: var(--radius-control);
+  }
+  .advisory-credential::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    flex: 0 0 7px;
+    background: var(--gold);
+  }
+  .cred-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+    margin-top: 2.25rem;
+  }
+  .cred-item {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--accent);
+    border-radius: var(--radius-control);
+    padding: 1.05rem 1.1rem;
+    font-family: 'Syne', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.055em;
+    text-transform: uppercase;
+  }
+
+  /* ── SERVICES ── */
+  .services-section { background: var(--surface-soft); }
+  .services-header { margin-bottom: 4.25rem; }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.15rem;
+    border: 0;
+  }
+  .service-card {
+    padding: 2.55rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    cursor: default;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .service-card:nth-child(3n) { border-right: 1px solid var(--border); }
+  .service-card:nth-last-child(-n+3) { border-bottom: 1px solid var(--border); }
+  .service-card:hover { border-color: rgba(15,42,68,0.18); box-shadow: 0 16px 38px rgba(15,42,68,0.1); transform: translateY(-2px); }
+  .service-card:hover .service-num { color: var(--gold-dark); }
+  .service-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    color: var(--gold-dark);
+    margin-bottom: 1.65rem;
+    transition: color 0.3s;
+  }
+  .service-name {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.22rem, 1.4vw, 1.35rem);
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 1.1rem;
+    line-height: 1.35;
+  }
+  .service-desc {
+    font-size: 1rem;
+    color: var(--text-body);
+    line-height: 1.75;
+    margin-bottom: 1.7rem;
+  }
+  .service-list { list-style: none; display: flex; flex-direction: column; gap: 0.82rem; }
+  .service-list li {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    padding-left: 1.2rem;
+    position: relative;
+    line-height: 1.7;
+  }
+  .service-list li::before {
+    content: '→';
+    position: absolute; left: 0;
+    color: var(--gold);
+    font-size: 0.85rem;
+  }
+
+  /* ── PRICING ── */
+  .pricing-section { background: var(--cream); }
+  .pricing-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 3.25rem;
+  }
+  .pricing-grid, .case-grid, .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.15rem;
+  }
+  .pricing-card, .case-card {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    padding: 2.35rem;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .pricing-service {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1.35;
+    margin-bottom: 1.15rem;
+  }
+  .pricing-amount {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.55rem, 2vw, 1.85rem);
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .pricing-note {
+    color: var(--text-body);
+    font-size: 1rem;
+    line-height: 1.65;
+    margin-top: 1.75rem;
+  }
+
+  /* ── CASES ── */
+  .cases-section { padding-top: 0; }
+  .case-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.28rem;
+    font-weight: 800;
+    color: var(--accent);
+    margin-bottom: 1.6rem;
+    line-height: 1.25;
+  }
+  .case-label {
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--gold-dark);
+    margin-bottom: 0.5rem;
+  }
+  .case-copy {
+    color: var(--text-body);
+    font-size: 1rem;
+    line-height: 1.75;
+    margin-bottom: 1.55rem;
+  }
+  .case-copy:last-child { margin-bottom: 0; }
+
+  /* ── WHY US ── */
+  .why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5.5rem;
+    align-items: start;
+  }
+  .why-points { display: flex; flex-direction: column; gap: 0; margin-top: 3.25rem; }
+  .why-point {
+    display: flex; gap: 1.65rem;
+    padding: 2.1rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .why-point:first-child { border-top: 1px solid var(--border); }
+  .why-point-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: rgba(15,42,68,0.2);
+    line-height: 1;
+    flex-shrink: 0;
+    width: 40px;
+  }
+  .why-point-content { flex: 1; }
+  .why-point-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.55rem;
+  }
+  .why-point-desc { font-size: 1rem; color: var(--text-body); line-height: 1.75; }
+  .why-right { padding-top: 3rem; }
+  .why-testimonial {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2.15rem;
+    margin-top: 2rem;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .testimonial-text {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: var(--black);
+    line-height: 1.65;
+    margin-bottom: 1.35rem;
+  }
+  .testimonial-author { font-size: 0.96rem; color: var(--text-muted); letter-spacing: 0.03em; }
+  .testimonial-author strong { color: var(--accent); font-weight: 600; }
+
+  /* ── PROCESS ── */
+  .process-section { background: var(--surface-soft); color: var(--black); }
+  .process-section .section-label { color: var(--gold-dark); }
+  .process-section .section-label::before { background: var(--gold-dark); }
+  .process-section .section-title { color: var(--black); }
+  .process-section .section-title em { color: var(--gold-dark); }
+  .process-section .section-body {
+    font-size: 1.06rem;
+    line-height: 1.75;
+  }
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 4rem;
+    border: 0;
+  }
+  .process-step {
+    padding: 2.3rem 2rem;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    position: relative;
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+  }
+  .process-step:last-child { border-right: 1px solid var(--border); }
+  .process-step-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2.75rem;
+    font-weight: 800;
+    color: rgba(184,147,56,0.34);
+    line-height: 1;
+    margin-bottom: 1.15rem;
+  }
+  .process-step-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 0.85rem;
+    line-height: 1.3;
+  }
+  .process-step-desc { font-size: 1rem; color: var(--text-body); line-height: 1.72; }
+  .process-arrow {
+    position: absolute;
+    right: -12px; top: 2.35rem;
+    width: 24px; height: 24px;
+    background: var(--accent);
+    display: flex; align-items: center; justify-content: center;
+    color: white; font-size: 0.82rem;
+    z-index: 1;
+  }
+  .process-step:last-child .process-arrow { display: none; }
+
+  /* ── CTA BAND ── */
+  .cta-band {
+    padding: 5.25rem 4rem;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+  }
+  .cta-band-text { }
+  .cta-band-label {
+    font-size: 0.86rem;
+    font-weight: 600;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.68);
+    margin-bottom: 0.75rem;
+  }
+  .cta-band-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.1;
+  }
+  .btn-dark {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--white);
+    border: 1px solid rgba(255,255,255,0.28);
+    padding: 1.12rem 2.5rem;
+    border-radius: var(--radius-control);
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    white-space: nowrap;
+    display: inline-block;
+  }
+  .btn-dark:hover { background: var(--surface-soft); transform: translateY(-2px); }
+
+  /* ── CONTACT ── */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6.5rem;
+  }
+  .contact-details { margin-top: 2.75rem; display: flex; flex-direction: column; gap: 1.75rem; }
+  .contact-item { display: flex; gap: 1.15rem; align-items: flex-start; }
+  .contact-icon {
+    width: 40px; height: 40px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--accent);
+    border-radius: var(--radius-control);
+    font-size: 0.92rem;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+  }
+  .contact-item-label { font-size: 0.84rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); margin-bottom: 5px; }
+  .contact-item-val { font-size: 1.04rem; color: var(--black); font-weight: 400; line-height: 1.6; overflow-wrap: anywhere; }
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.15rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-soft);
+    padding: 2rem;
+    border-radius: var(--radius-card);
+  }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.15rem; }
+  .form-field { display: flex; flex-direction: column; gap: 0.55rem; }
+  .form-label {
+    font-size: 0.88rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray);
+  }
+  .form-input, .form-select, .form-textarea {
+    background: var(--white);
+    border: 1px solid var(--border);
+    color: var(--black);
+    padding: 1rem 1.2rem;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    border-radius: var(--radius-control);
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--accent); background: var(--white); box-shadow: 0 0 0 3px rgba(15,42,68,0.08); }
+  .form-input[aria-invalid="true"], .form-select[aria-invalid="true"], .form-textarea[aria-invalid="true"] {
+    border-color: var(--gold-dark);
+  }
+  .form-select option { background: var(--white); color: var(--black); }
+  .form-textarea { resize: vertical; min-height: 170px; }
+  .form-error {
+    display: none;
+    border: 1px solid rgba(184,147,56,0.36);
+    background: rgba(184,147,56,0.08);
+    color: var(--gold-dark);
+    padding: 0.95rem 1.1rem;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  .form-error.visible { display: block; }
+
+  /* ── FAQ ── */
+  .faq-section { background: var(--surface-soft); }
+  .faq-grid {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 5.5rem;
+    align-items: start;
+  }
+  .faq-list {
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: var(--shadow-card);
+    padding: 0 1.5rem;
+    border-radius: var(--radius-card);
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--border);
+  }
+  .faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: center;
+    background: transparent;
+    border: 0;
+    color: var(--accent);
+    padding: 1.65rem 0;
+    font-family: 'Syne', sans-serif;
+    font-size: 1.08rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+  }
+  .faq-question span { color: var(--gold-dark); font-size: 1.4rem; line-height: 1; transition: transform 0.2s; }
+  .faq-question[aria-expanded="true"] span { transform: rotate(45deg); }
+  .faq-answer {
+    display: none;
+    color: var(--text-body);
+    font-size: 1rem;
+    line-height: 1.75;
+    padding: 0 0 1.65rem;
+    max-width: 680px;
+  }
+  .faq-answer.open { display: block; }
+
+  /* ── FOOTER ── */
+  footer {
+    padding: 4.25rem 4rem 6rem;
+    border-top: 0;
+    background: var(--accent);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1.2fr;
+    gap: 2.5rem;
+  }
+  .footer-logo {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.22rem;
+    font-weight: 800;
+    color: var(--white);
+    text-decoration: none;
+  }
+  .footer-logo span { color: var(--gold-light); }
+  .footer-tagline, .footer-copy, .footer-note { font-size: 0.98rem; color: rgba(255,255,255,0.76); line-height: 1.78; margin-top: 1rem; }
+  .footer-heading {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--gold-light);
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+  }
+  .footer-links { display: flex; flex-direction: column; gap: 0.7rem; list-style: none; }
+  .footer-links a, .footer-contact a, .footer-contact span { font-size: 0.98rem; color: rgba(255,255,255,0.82); text-decoration: none; transition: color 0.2s; line-height: 1.7; overflow-wrap: anywhere; }
+  .footer-links a:hover { color: var(--gold-light); }
+  .footer-contact { display: flex; flex-direction: column; gap: 0.7rem; }
+  .footer-contact a:hover { color: var(--gold-light); }
+  .floating-whatsapp {
+    position: fixed;
+    right: 1.4rem;
+    bottom: 2rem;
+    z-index: 120;
+    font-family: 'Syne', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--white);
+    background: var(--accent);
+    border: 1px solid rgba(255,255,255,0.18);
+    box-shadow: 0 14px 35px rgba(15,42,68,0.24);
+    padding: 0.9rem 1.15rem;
+    border-radius: var(--radius-control);
+    text-decoration: none;
+    transition: transform 0.2s, background 0.2s;
+  }
+  .floating-whatsapp:hover { background: var(--accent-light); transform: translateY(-2px); }
+
+  /* ── ANIMATIONS ── */
+  .fade-up { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .menu-toggle { display: flex; }
+    .nav-links {
+      display: none;
+      position: absolute;
+      left: 1.5rem;
+      right: 1.5rem;
+      top: calc(100% + 0.75rem);
+      flex-direction: column;
+      gap: 0;
+      background: rgba(255,255,255,0.98);
+      border: 1px solid var(--border);
+      padding: 0.75rem;
+      border-radius: var(--radius-card);
+      box-shadow: 0 20px 45px rgba(15,42,68,0.12);
+    }
+    nav.menu-open .nav-links { display: flex; }
+    .nav-links a { display: block; padding: 0.95rem 0.75rem; }
+    .nav-mobile-cta { display: block; }
+    .nav-mobile-cta a {
+      margin-top: 0.4rem;
+      background: var(--accent);
+      color: var(--white) !important;
+      text-align: center;
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+    }
+    .nav-cta { padding: 0.75rem 1rem; font-size: 0.8rem; margin-left: auto; }
+    .menu-toggle { margin-left: 0.75rem; order: 3; }
+    .hero { padding: 7.25rem 1.5rem 5rem; min-height: auto; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .btn-primary, .btn-secondary, .btn-dark { text-align: center; }
+    .trust-bar { grid-template-columns: 1fr 1fr; }
+    .hero-stats { position: static; flex-direction: row; margin-top: 2.25rem; gap: 2rem; }
+    .hero-stat { text-align: left; }
+    section { padding: 5.25rem 1.5rem; }
+    .about-grid, .why-grid, .contact-grid, .consultant-grid, .faq-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .consultant-grid { padding-top: 5rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .service-card { border-right: 1px solid var(--border) !important; }
+    .service-card:nth-last-child(-n+3) { border-bottom: 1px solid var(--border); }
+    .service-card:last-child { border-bottom: 1px solid var(--border); }
+    .pricing-header { display: block; }
+    .pricing-grid, .case-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .process-step { border-bottom: 1px solid var(--border); }
+    .cta-band { flex-direction: column; align-items: flex-start; }
+    footer { grid-template-columns: 1fr; padding: 3rem 1.5rem 5.5rem; }
+  }
+
+  @media (min-width: 901px) and (max-width: 1180px) {
+    nav { padding: 1.15rem 2rem; }
+    .nav-links { gap: 1.35rem; }
+    .nav-links a { font-size: 0.84rem; }
+    .hero { padding-left: 2.5rem; padding-right: 2.5rem; }
+    .hero-stats { right: 2.5rem; }
+    section { padding-left: 2.5rem; padding-right: 2.5rem; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .service-card:nth-child(3n) { border-right: 1px solid var(--border); }
+    .service-card:nth-child(2n) { border-right: 1px solid var(--border); }
+    .service-card:nth-last-child(-n+3) { border-bottom: 1px solid var(--border); }
+    .service-card:nth-last-child(-n+2) { border-bottom: 1px solid var(--border); }
+    .process-steps { grid-template-columns: repeat(2, 1fr); }
+    .process-step:nth-child(2n) { border-right: 1px solid var(--border); }
+    .process-step:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
+    .process-step:nth-child(2) .process-arrow { display: none; }
+    footer { grid-template-columns: 1fr 1fr; padding-left: 2.5rem; padding-right: 2.5rem; }
+  }
+
+  @media (max-width: 560px) {
+    .nav-cta { display: none; }
+    .hero h1 { font-size: clamp(2.55rem, 14vw, 3.75rem); line-height: 1; }
+    .hero-sub { font-size: 1.08rem; }
+    .section-title { font-size: clamp(2.1rem, 11vw, 3.2rem); }
+    .trust-bar, .cred-list, .form-row { grid-template-columns: 1fr; }
+    .hero-stats { flex-direction: column; gap: 1.2rem; }
+    .process-steps { grid-template-columns: 1fr; }
+    .process-step { border-right: 1px solid var(--border); }
+    .process-arrow { display: none; }
+    .consultant-card { min-height: auto; padding: 2.2rem; }
+    .advisory-card-title { font-size: 1.65rem; }
+    .advisory-credential { font-size: 0.95rem; }
+    .floating-whatsapp { right: 1rem; bottom: 1.25rem; padding: 0.75rem 0.9rem; font-size: 0.72rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">Falcon<span>&</span>Co</a>
+  <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+    <span class="menu-toggle-lines" aria-hidden="true"></span>
+  </button>
+  <ul class="nav-links" id="primary-navigation">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#why-us">Why Us</a></li>
+    <li><a href="#process">Process</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li class="nav-mobile-cta"><a href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener">Get a free consult</a></li>
+  </ul>
+  <a href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." class="nav-cta" target="_blank" rel="noopener">Get a free consult</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-eyebrow">Tax · Accounting · Business Advisory</div>
+  <h1>Tax &amp; accounting<br>support for modern<br><em>Pakistani businesses.</em></h1>
+  <p class="hero-sub">Income tax, sales tax, bookkeeping, payroll, and business registration — handled quickly, clearly, and professionally.</p>
+  <div class="hero-actions">
+    <a href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." class="btn-primary" target="_blank" rel="noopener">Book a free consultation</a>
+    <a href="#services" class="btn-secondary">Our services</a>
+  </div>
+  <div class="trust-bar" aria-label="Trust signals">
+    <div class="trust-badge"><strong>Compliance</strong>FBR-focused compliance</div>
+    <div class="trust-badge"><strong>Training</strong>ICMA-trained advisory</div>
+    <div class="trust-badge"><strong>Process</strong>Digital-first process</div>
+    <div class="trust-badge"><strong>Coverage</strong>Serving clients nationwide</div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="hero-stat-num">Fast</div>
+      <div class="hero-stat-label">Turnaround</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">FBR</div>
+      <div class="hero-stat-label">Focused</div>
+    </div>
+    <div class="hero-stat">
+      <div class="hero-stat-num">Clear</div>
+      <div class="hero-stat-label">Pricing</div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-inner">
+    <span class="marquee-item">Income Tax Returns <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Sales Tax (FBR) <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Bookkeeping & Accounts <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Company Registration <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Payroll Processing <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Business Advisory <span class="marquee-dot"></span></span>
+    <span class="marquee-item">SECP Compliance <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Financial Modelling <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Income Tax Returns <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Sales Tax (FBR) <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Bookkeeping & Accounts <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Company Registration <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Payroll Processing <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Business Advisory <span class="marquee-dot"></span></span>
+    <span class="marquee-item">SECP Compliance <span class="marquee-dot"></span></span>
+    <span class="marquee-item">Financial Modelling <span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid fade-up">
+    <div class="about-left">
+      <div class="section-label">Who we are</div>
+      <h2 class="section-title">Built for the<br><em>new Pakistan</em><br>business owner.</h2>
+      <p class="section-body">Falcon & Co was founded to make tax, accounting, and business compliance easier to understand for people who are busy running real businesses. We combine professional training with a practical, digital-first process, so your work moves clearly from documents to filing.</p>
+      <div class="about-quote">"We believe every business deserves financial clarity — not just the large ones."</div>
+      <p class="section-body">Based in Lahore, we serve clients across Pakistan. Whether you're a salaried individual, a growing e-commerce brand, or a registered SME, we tailor our approach to your exact situation.</p>
+    </div>
+    <div class="about-right">
+      <div class="about-values">
+        <div class="about-value">
+          <div class="value-icon">01</div>
+          <div class="value-text">
+            <div class="value-title">Transparent pricing</div>
+            <div class="value-desc">Fees are discussed upfront based on your documents, business type, and compliance status, so the scope is clear before work begins.</div>
+          </div>
+        </div>
+        <div class="about-value">
+          <div class="value-icon">02</div>
+          <div class="value-text">
+            <div class="value-title">Speed without compromise</div>
+            <div class="value-desc">Complete documents help us move quickly. We keep the process organized, explain delays early, and focus on accurate work.</div>
+          </div>
+        </div>
+        <div class="about-value">
+          <div class="value-icon">03</div>
+          <div class="value-text">
+            <div class="value-title">ICMA-trained advisory</div>
+            <div class="value-desc">Training in cost management, taxation, and financial analysis supports practical guidance for compliance and business decisions.</div>
+          </div>
+        </div>
+        <div class="about-value">
+          <div class="value-icon">04</div>
+          <div class="value-text">
+            <div class="value-title">Clear communication</div>
+            <div class="value-desc">WhatsApp, call, or email support keeps the work easy to follow, with updates shared in plain language during business hours.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONSULTANT -->
+<section id="consultant" class="consultant-section">
+  <div class="consultant-grid fade-up">
+    <div>
+      <div class="section-label">Meet the Consultant</div>
+      <h2 class="section-title">Practical guidance from<br>someone who understands<br><em>compliance and costs.</em></h2>
+      <p class="section-body">Falcon & Co is led by an ICMA-trained consultant focused on tax compliance, cost control, bookkeeping systems, and practical business advisory for Pakistani SMEs, freelancers, and growing companies.</p>
+      <div class="cred-list" aria-label="Consultant credibility points">
+        <div class="cred-item">ICMA-trained</div>
+        <div class="cred-item">Tax &amp; compliance focused</div>
+        <div class="cred-item">SME advisory</div>
+        <div class="cred-item">Remote support across Pakistan</div>
+      </div>
+    </div>
+    <div class="consultant-card" aria-label="Falcon & Co advisory credentials">
+      <div class="advisory-card-content">
+        <div class="advisory-card-kicker">Advisory support</div>
+        <div class="advisory-card-title">Falcon &amp; Co Advisory Desk</div>
+        <p class="advisory-card-subtitle">Tax compliance, bookkeeping systems, cost control, and practical business support for Pakistani SMEs, freelancers, and growing companies.</p>
+        <div class="advisory-credentials">
+          <div class="advisory-credential">ICMA-trained advisory</div>
+          <div class="advisory-credential">FBR-focused compliance support</div>
+          <div class="advisory-credential">Remote document-based process</div>
+          <div class="advisory-credential">Clear guidance before filing</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services-section">
+  <div class="services-header fade-up">
+    <div class="section-label">What we do</div>
+    <h2 class="section-title">Services built for<br><em>every stage</em> of your<br>business.</h2>
+  </div>
+  <div class="services-grid fade-up">
+    <div class="service-card">
+      <div class="service-num">01 — Tax Compliance</div>
+      <div class="service-name">Avoid penalties and stay tax compliant</div>
+      <div class="service-desc">We help individuals, freelancers, and businesses prepare income tax filings, understand FBR requirements, and keep records organized.</div>
+      <ul class="service-list">
+        <li>Individual & salaried tax returns</li>
+        <li>SME & business income tax returns</li>
+        <li>Advance tax (Section 147) management</li>
+        <li>Withholding tax statements (Section 165)</li>
+        <li>FBR notices & correspondence handling</li>
+        <li>Active Taxpayer List (ATL) restoration</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">02 — Sales Tax</div>
+      <div class="service-name">Manage sales tax without confusion</div>
+      <div class="service-desc">From first-time registration to monthly return filing, we help your business handle sales tax obligations with proper reconciliations.</div>
+      <ul class="service-list">
+        <li>Sales tax registration on IRIS</li>
+        <li>Monthly sales tax return filing</li>
+        <li>Input/output tax reconciliation</li>
+        <li>e-Commerce & digital services GST</li>
+        <li>Sales tax audit support</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">03 — Bookkeeping</div>
+      <div class="service-name">Know exactly where your money goes</div>
+      <div class="service-desc">Clean books make compliance easier and decisions clearer. We maintain organized accounts that are ready for monthly review and tax filing.</div>
+      <ul class="service-list">
+        <li>Monthly bookkeeping & reconciliation</li>
+        <li>Profit & loss and balance sheet prep</li>
+        <li>QuickBooks / Wave Accounting setup</li>
+        <li>Bank reconciliation statements</li>
+        <li>Annual accounts for tax purposes</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">04 — Payroll</div>
+      <div class="service-name">Pay your team accurately and on time</div>
+      <div class="service-desc">We support salary calculations, payroll records, tax deductions, and contribution tracking so monthly payroll is handled consistently.</div>
+      <ul class="service-list">
+        <li>Monthly payroll calculation</li>
+        <li>Salary slip preparation</li>
+        <li>Income tax deduction at source</li>
+        <li>EOBI & PESSI contribution management</li>
+        <li>Annual payroll tax certificates</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">05 — Registration</div>
+      <div class="service-name">Start your business legally and correctly</div>
+      <div class="service-desc">Choose the right structure, complete registrations, and understand your first compliance obligations before you begin operating.</div>
+      <ul class="service-list">
+        <li>SECP company registration (Pvt Ltd, SMC)</li>
+        <li>Sole proprietorship & partnership setup</li>
+        <li>NTN & STRN registration with FBR</li>
+        <li>CNIC verification & KYC compliance</li>
+        <li>Business name search & reservation</li>
+      </ul>
+    </div>
+    <div class="service-card">
+      <div class="service-num">06 — Advisory</div>
+      <div class="service-name">Make better financial decisions</div>
+      <div class="service-desc">Beyond compliance, we help you read your numbers, manage costs, plan cash flow, and make practical financial decisions.</div>
+      <ul class="service-list">
+        <li>Business feasibility reports</li>
+        <li>Financial modelling & projections</li>
+        <li>Cost management analysis</li>
+        <li>CFO-on-retainer for growing SMEs</li>
+        <li>Startup financial planning</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="pricing-section">
+  <div class="pricing-header fade-up">
+    <div>
+      <div class="section-label">Starting prices</div>
+      <h2 class="section-title">Transparent<br><em>starting prices.</em></h2>
+    </div>
+    <p class="section-body">Clear starting points. Final quote depends on your documents, business type, and compliance status.</p>
+  </div>
+  <div class="pricing-grid fade-up">
+    <div class="pricing-card">
+      <div class="pricing-service">Salaried Tax Return</div>
+      <div class="pricing-amount">Starting from Rs 5,000</div>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-service">Freelancer / Business Tax Filing</div>
+      <div class="pricing-amount">Starting from Rs 10,000</div>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-service">Sales Tax Return</div>
+      <div class="pricing-amount">Starting from Rs 8,000/month</div>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-service">Company Registration</div>
+      <div class="pricing-amount">Starting from Rs 25,000</div>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-service">Monthly Bookkeeping</div>
+      <div class="pricing-amount">Starting from Rs 15,000/month</div>
+    </div>
+    <div class="pricing-card">
+      <div class="pricing-service">Payroll Processing</div>
+      <div class="pricing-amount">Starting from Rs 10,000/month</div>
+    </div>
+  </div>
+  <p class="pricing-note fade-up">Prices are indicative and may vary based on complexity.</p>
+</section>
+
+<!-- CLIENT SITUATIONS -->
+<section id="client-situations" class="cases-section">
+  <div class="services-header fade-up">
+    <div class="section-label">Client situations we handle</div>
+    <h2 class="section-title">Common problems,<br><em>practical next steps.</em></h2>
+  </div>
+  <div class="case-grid fade-up">
+    <div class="case-card">
+      <div class="case-title">A. Late Tax Returns</div>
+      <div class="case-label">Problem</div>
+      <div class="case-copy">Multiple years of unfiled returns.</div>
+      <div class="case-label">Solution</div>
+      <div class="case-copy">Document review, return preparation, filing support, and ATL guidance.</div>
+    </div>
+    <div class="case-card">
+      <div class="case-title">B. New Business Registration</div>
+      <div class="case-label">Problem</div>
+      <div class="case-copy">Founder unsure whether to register as sole proprietor or company.</div>
+      <div class="case-label">Solution</div>
+      <div class="case-copy">Structure guidance, NTN/SECP support, and compliance checklist.</div>
+    </div>
+    <div class="case-card">
+      <div class="case-title">C. Monthly Accounts Cleanup</div>
+      <div class="case-label">Problem</div>
+      <div class="case-copy">Business had sales but no proper bookkeeping.</div>
+      <div class="case-label">Solution</div>
+      <div class="case-copy">Bank reconciliation, monthly reports, and tax-ready accounts.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why-us">
+  <div class="why-grid">
+    <div class="why-left fade-up">
+      <div class="section-label">Why Falcon & Co</div>
+      <h2 class="section-title">A different kind<br>of <em>consulting</em><br>firm.</h2>
+      <p class="section-body">We work for business owners who want clear answers, organized records, and professional support without unnecessary complexity. The goal is simple: make compliance easier to manage and financial decisions easier to understand.</p>
+      <div class="why-points">
+        <div class="why-point">
+          <div class="why-point-num">01</div>
+          <div class="why-point-content">
+            <div class="why-point-title">Fixed, transparent pricing</div>
+            <div class="why-point-desc">You get a clear quote before work starts, based on the documents, deadlines, and complexity involved.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-num">02</div>
+          <div class="why-point-content">
+            <div class="why-point-title">Digital-first delivery</div>
+            <div class="why-point-desc">Everything is handled remotely. Share documents via WhatsApp, receive filings by email. No unnecessary office visits required.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-num">03</div>
+          <div class="why-point-content">
+            <div class="why-point-title">You deal with a qualified consultant</div>
+            <div class="why-point-desc">Your work is reviewed with professional care, and technical points are explained in plain language.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-num">04</div>
+          <div class="why-point-content">
+            <div class="why-point-title">Proactive, not reactive</div>
+            <div class="why-point-desc">We help you understand upcoming deadlines, missing documents, and compliance risks before they become harder to resolve.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="why-right fade-up">
+      <div class="section-label">Client voices</div>
+      <h3 style="font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--accent);margin-bottom:0.5rem;">What our clients say</h3>
+      <p style="font-size:0.98rem;color:var(--text-muted);line-height:1.7;margin-bottom:1.7rem;">Anonymized feedback from client conversations.</p>
+      <div class="why-testimonial">
+        <div class="testimonial-text">"I had late returns and was not sure where to start. The document checklist and filing steps were explained clearly."</div>
+        <div class="testimonial-author"><strong>SME owner, Lahore</strong></div>
+      </div>
+      <div class="why-testimonial" style="margin-top:1rem;">
+        <div class="testimonial-text">"As a freelancer, I needed help understanding what income records mattered. The process was practical and easy to follow."</div>
+        <div class="testimonial-author"><strong>Freelancer, Karachi</strong></div>
+      </div>
+      <div class="why-testimonial" style="margin-top:1rem;">
+        <div class="testimonial-text">"We needed registration guidance before opening accounts and signing clients. The options were explained without jargon."</div>
+        <div class="testimonial-author"><strong>Startup founder, Islamabad</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="process-section">
+  <div class="fade-up">
+    <div class="section-label">How it works</div>
+    <h2 class="section-title">From first call to<br><em>fully filed</em> — in four steps.</h2>
+    <p class="section-body" style="color:var(--text-body);">The process is built around clear checklists, practical updates, and plain-language explanations, so you know what is needed at each step.</p>
+  </div>
+  <div class="process-steps fade-up">
+    <div class="process-step">
+      <div class="process-arrow">→</div>
+      <div class="process-step-num">01</div>
+      <div class="process-step-title">Free consultation</div>
+      <div class="process-step-desc">Book a 15-minute call or WhatsApp chat. We understand your situation, identify exactly what you need, and give you a fixed quote — no obligation.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-arrow">→</div>
+      <div class="process-step-num">02</div>
+      <div class="process-step-title">Document collection</div>
+      <div class="process-step-desc">We send you a simple checklist of required documents. You share them via WhatsApp or email — no scanning equipment or office visits needed.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-arrow">→</div>
+      <div class="process-step-num">03</div>
+      <div class="process-step-title">We handle everything</div>
+      <div class="process-step-desc">Our consultant processes your filing or advisory work with full accuracy checks. You receive updates throughout — no radio silence.</div>
+    </div>
+    <div class="process-step">
+      <div class="process-step-num">04</div>
+      <div class="process-step-title">Delivery & confirmation</div>
+      <div class="process-step-desc">We deliver your completed filing with a plain-English summary of what was done and what it means. Acknowledgement receipts included.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band fade-up">
+  <div class="cta-band-text">
+    <div class="cta-band-label">Ready to start?</div>
+    <div class="cta-band-title">Get your first consultation<br>free and start with clarity.</div>
+  </div>
+  <a href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." class="btn-dark" target="_blank" rel="noopener">Book your free call →</a>
+</div>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+  <div class="faq-grid fade-up">
+    <div>
+      <div class="section-label">FAQ</div>
+      <h2 class="section-title">Questions before<br><em>you start?</em></h2>
+      <p class="section-body">Here are the common questions clients ask before booking a consultation or sharing documents.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1" id="faq-question-1">
+          Can everything be handled online?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+          Yes. Consultations, document collection, status updates, and delivery can be handled through WhatsApp and email. Office visits are not required for most services.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+          What documents are needed for tax filing?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+          It depends on your income type. Common documents include CNIC, salary certificates, bank statements, business income records, withholding certificates, and expense details.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+          How long does a tax return take?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+          Straightforward returns can often move quickly once complete documents are received. More complex cases, missing records, or prior-year issues may need additional review.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+          Do you work with freelancers and online sellers?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+          Yes. We work with freelancers, online sellers, service providers, small businesses, and growing companies that need practical tax and bookkeeping support.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+          Can you respond to FBR notices?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
+          We can review notices, explain what they mean, identify the documents needed, and support preparation of the response according to the issue raised.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+          Do you offer monthly bookkeeping?<span aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6">
+          Yes. Monthly bookkeeping can include bank reconciliation, accounts preparation, basic reporting, and tax-ready records depending on your business needs.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid fade-up">
+    <div>
+      <div class="section-label">Get in touch</div>
+      <h2 class="section-title">Let's talk<br>about your<br><em>numbers.</em></h2>
+      <p class="section-body">Whether you have a simple question or a complex tax situation, start with a free consultation on WhatsApp. We will review the basics and guide you on the next step.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">WA</div>
+          <div>
+            <div class="contact-item-label">WhatsApp</div>
+            <div class="contact-item-val">+92 326 4141788</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">@</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-val">FalconConsultants.intl@gmail.com</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">in</div>
+          <div>
+            <div class="contact-item-label">LinkedIn</div>
+            <div class="contact-item-val">linkedin.com/company/falconandco</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Based in</div>
+            <div class="contact-item-val">Lahore, Pakistan — serving clients nationwide</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-error" id="form-error" role="alert"></div>
+        <div class="form-row">
+          <div class="form-field">
+            <label class="form-label" for="full-name">Full name</label>
+            <input type="text" class="form-input" id="full-name" name="fullName" placeholder="Ahmad Ali" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="phone">Phone / WhatsApp</label>
+            <input type="tel" class="form-input" id="phone" name="phone" placeholder="+92 326 4141788" autocomplete="tel">
+          </div>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="email">Email address</label>
+          <input type="email" class="form-input" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="service">Service needed</label>
+          <select class="form-select" id="service" name="service">
+            <option value="">Select a service...</option>
+            <option>Income tax return filing</option>
+            <option>Sales tax registration & returns</option>
+            <option>Bookkeeping & accounts</option>
+            <option>Payroll processing</option>
+            <option>Company / business registration</option>
+            <option>Business & financial advisory</option>
+            <option>Not sure — need guidance</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label class="form-label" for="message">Tell us about your situation</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Give us a brief overview — what's your business type, what do you need, any deadlines coming up?"></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="text-align:center;">Send enquiry →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <a href="#home" class="footer-logo">Falcon<span>&</span>Co</a>
+    <p class="footer-tagline">Tax, accounting, bookkeeping, payroll, and business advisory support for clients across Pakistan.</p>
+    <div class="footer-copy">© 2026 Falcon & Co. All rights reserved. Lahore, Pakistan.</div>
+  </div>
+  <div>
+    <div class="footer-heading">Contact</div>
+    <div class="footer-contact">
+      <a href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener">WhatsApp: +92 326 4141788</a>
+      <a href="mailto:FalconConsultants.intl@gmail.com">FalconConsultants.intl@gmail.com</a>
+      <span>Office hours: Mon-Sat, 10am-6pm</span>
+    </div>
+  </div>
+  <div>
+    <div class="footer-heading">Services</div>
+    <ul class="footer-links">
+      <li><a href="#services">Income tax filing</a></li>
+      <li><a href="#services">Sales tax returns</a></li>
+      <li><a href="#services">Bookkeeping</a></li>
+      <li><a href="#services">Payroll processing</a></li>
+      <li><a href="#services">Company registration</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="footer-heading">Compliance note</div>
+    <p class="footer-note">Falcon & Co provides advisory and compliance support. Final tax positions depend on applicable law, documentation, and FBR requirements.</p>
+  </div>
+</footer>
+
+<a class="floating-whatsapp" href="https://wa.me/923264141788?text=Hello%20Falcon%20%26%20Co%2C%20I%20would%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+const whatsAppBaseUrl = 'https://wa.me/923264141788';
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+const nav = document.querySelector('nav');
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelectorAll('.nav-links a');
+
+if (nav && menuToggle) {
+  menuToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('menu-open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+    menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+  });
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('menu-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+    });
+  });
+}
+
+document.querySelectorAll('.faq-question').forEach(button => {
+  const answer = document.getElementById(button.getAttribute('aria-controls'));
+  if (!answer) return;
+  answer.hidden = true;
+
+  button.addEventListener('click', () => {
+    const isOpen = button.getAttribute('aria-expanded') === 'true';
+    button.setAttribute('aria-expanded', String(!isOpen));
+    answer.hidden = isOpen;
+    answer.classList.toggle('open', !isOpen);
+  });
+});
+
+const contactForm = document.getElementById('contact-form');
+const formError = document.getElementById('form-error');
+
+if (contactForm && formError) {
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+
+    const fields = {
+      name: document.getElementById('full-name'),
+      phone: document.getElementById('phone'),
+      email: document.getElementById('email'),
+      service: document.getElementById('service'),
+      message: document.getElementById('message')
+    };
+
+    const required = [
+      ['name', 'Full name'],
+      ['phone', 'Phone'],
+      ['service', 'Service needed'],
+      ['message', 'Message']
+    ];
+
+    const missing = required.filter(([key]) => !fields[key].value.trim());
+
+    Object.values(fields).forEach(field => field.removeAttribute('aria-invalid'));
+
+    if (missing.length) {
+      missing.forEach(([key]) => fields[key].setAttribute('aria-invalid', 'true'));
+      formError.textContent = `Please complete: ${missing.map(([, label]) => label).join(', ')}.`;
+      formError.classList.add('visible');
+      fields[missing[0][0]].focus();
+      return;
+    }
+
+    formError.textContent = '';
+    formError.classList.remove('visible');
+
+    const enquiryMessage = [
+      'Hello Falcon & Co, I would like to send an enquiry.',
+      '',
+      `Full name: ${fields.name.value.trim()}`,
+      `Phone: ${fields.phone.value.trim()}`,
+      `Email: ${fields.email.value.trim() || 'Not provided'}`,
+      `Service needed: ${fields.service.value.trim()}`,
+      `Message: ${fields.message.value.trim()}`
+    ].join('\n');
+
+    window.open(`${whatsAppBaseUrl}?text=${encodeURIComponent(enquiryMessage)}`, '_blank', 'noopener');
+  });
+}
+</script>
+</body>
+</html>
